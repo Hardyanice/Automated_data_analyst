@@ -1,0 +1,30 @@
+# Agent orchestration
+langgraph
+
+# LLM API
+cohere
+
+# Data analysis
+pandas
+numpy
+scipy
+statsmodels
+
+# Visualization
+plotly
+
+# Dashboard
+streamlit
+
+# File handling
+openpyxl
+pyarrow
+
+# Data validation / structured state
+pydantic
+
+# Environment variables
+python-dotenv
+
+# Testing
+pytest
